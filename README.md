@@ -11,6 +11,8 @@ The list of all my mods available here, categorised by game.
 [Hide HID Devices](https://github.com/HungryManticore/HideHIDDevices) - Hot Pursuit 2 crashes to desktop when it detects an incompatible HID device. This script allows user to hide such devices from the game, thus preventing the crash.
 
 # Need for Speed Hot Pursuit Remastered
+[Single Race mod](https://github.com/HungryManticore/NFSHPR-Single-Race) - replaces the Wall menu with Single Race, allowing the player to play customizable single player races.
+
 [Event Randomizer](https://github.com/HungryManticore/NFSHPR-EventRandomizer) - randomises opponents and cops (which always pick cars from the same class as the player's car), weather and time of day, bringing some replay value to the game
 
 # Need for Speed Most Wanted 2012
