@@ -15,6 +15,9 @@ The list of all my mods available here, categorised by game.
 
 [Event Randomizer](https://github.com/HungryManticore/NFSHPR-EventRandomizer) - randomises opponents and cops (which always pick cars from the same class as the player's car), weather and time of day, bringing some replay value to the game
 
+# Need for Speed Hot Pursuit 2010
+[Single Race mod](https://github.com/HungryManticore/NFSHP2010-Single-Race) - HPR mod ported to HP2010
+
 # Need for Speed Most Wanted 2012
 [Open Races](https://github.com/HungryManticore/MW2012-Open-Races) - allows the player to use any car in any race, randomises opponents
 
