@@ -1,6 +1,9 @@
 # My Mods
 The list of all my mods available here, categorised by game.
 
+# Blur
+[Single Race](https://github.com/HungryManticore/Blur-Single-Race) - adds Single Race mode to the game
+
 # DiRT 2
 [Any car on any track](https://github.com/HungryManticore/DiRT-2-ACAT) - removes restrictions found in Free Race mode, you can now race any car on any track
 
