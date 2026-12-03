@@ -10,6 +10,9 @@ The list of all my mods available here, categorised by game.
 # DiRT Showdown
 [Single Race mode](https://github.com/HungryManticore/Dirt-Showdown-Single-Race) - transforms Split Screen into Single Race
 
+# Gear.Club Unlimited 2
+[Single Race mode](https://github.com/HungryManticore/GCU2-Single-Race) - adds Single Race mode into the game
+
 # Need for Speed Hot Pursuit 2
 [Hide HID Devices](https://github.com/HungryManticore/HideHIDDevices) - Hot Pursuit 2 crashes to desktop when it detects an incompatible HID device. This script allows user to hide such devices from the game, thus preventing the crash.
 
